@@ -1,2 +1,2 @@
 # KnowledgeBase
-A repository to post and share my knowledge base on vario
+A repository to post and share my knowledge base on various topics
